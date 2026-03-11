@@ -269,7 +269,7 @@ created_at
 Clone the repository:
 
 ```
-git clone https://github.com/erisuruqi/libraryms.git
+git clone https://github.com/uruqierisi/libraryms.git
 ```
 
 Navigate into the project folder:
